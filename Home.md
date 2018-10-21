@@ -1,4 +1,4 @@
-Welcome to the Personal Condition Tracker wiki! Personal Condition Tracker is a simple and attractive Android application that allows an individual to take, photos of skin issues and notes about medical issues. This wiki attempts to document and explain the various features implemented within it. Available pages are:
+**Welcome to the Personal Condition Tracker wiki!** Personal Condition Tracker is a simple and attractive Android application that allows an individual to take, photos of skin issues and notes about medical issues. This wiki attempts to document and explain the various features implemented within it. Available pages are:
 
 * Requirements: Detailed textual use cases describing the tasks for using the application
 * User Interface Mockup and Storyboard: Diagram of the layout of the main user interface and major dialogs, with comments describing the important elements. Also provided, storyboard sequences of using the application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input.
