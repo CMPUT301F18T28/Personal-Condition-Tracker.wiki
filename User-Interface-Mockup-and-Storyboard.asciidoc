@@ -1,2 +1,3 @@
-The storyboard for our project is displayed below:
+### The above image shows the storyboard for our proposed design:
 image::https://github.com/CMPUT301F18T28/Personal-Condition-Tracker/blob/master/doc/ConditionTrackerStoryboard.svg[ConditionTrackStoryboard]
+
