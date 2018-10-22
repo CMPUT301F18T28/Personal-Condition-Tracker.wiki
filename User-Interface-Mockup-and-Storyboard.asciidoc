@@ -1,1 +1,2 @@
-<TODO: Insert storyboard>
+The storyboard for our project is displayed below:
+:image::https://github.com/CMPUT301F18T28/Personal-Condition-Tracker/blob/master/doc/ConditionTrackerStoryboard.svg[ConditionTrackerStoryboard]
