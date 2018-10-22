@@ -9,8 +9,8 @@
 * Postcondition: A condition has been created and stored in the app.
 
 * Basic Flow:
-*     System generates a new condition with the current date.
-*     System prompts the patient for a title and description.
+    * System generates a new condition with the current date.
+    * System prompts the patient for a title and description.
 *     The patient enters the title and the description into the appropriate fields.
  * The patient hits “Submit”.
  * The system records the inputted title and description.
