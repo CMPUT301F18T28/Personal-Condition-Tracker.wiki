@@ -9,12 +9,12 @@
 * Postcondition: A condition has been created and stored in the app.
 
 * Basic Flow:
-    1. System generates a new condition with the current date.
-    2. System prompts the patient for a title and description.
-    3. The patient enters the title and the description into the appropriate fields.
-    4. The patient hits “Submit”.
-    5. The system records the inputted title and description.
-    6. The system displays the list of problems.
+    * System generates a new condition with the current date.
+    * System prompts the patient for a title and description.
+    * The patient enters the title and the description into the appropriate fields.
+    * The patient hits “Submit”.
+    * The system records the inputted title and description.
+    * The system displays the list of problems.
 
 * Exceptions:
     * 4.1. The user enters a title greater than 30 characters or 0 characters, or a description with greater than 300 characters or 0 characters.
@@ -169,7 +169,7 @@
 * Postcondition: The selected condition is modified.
 
 * Basic Flow:
-    * The system displays the title, date, and description for the selected condition. All of the fields are selectable by long click and are thus editable.
+    * The system displays the title, date, and description for the selected condition. All of the fields are select-able by long click and are thus editable.
     * The user selects and edits one or more fields. 
     * The user submits the changes (taps the “Submit” button.)
     * The system updates selected condition.
@@ -180,7 +180,7 @@
     * 4.2: The changes are stored locally.
     * 4.3: Updating the system will occur when connectivity resumes.
 
-#### Note: Exceptions with respect to the number of characters in each respective field will be automatically handled by limiting the number of characters that can be entered.
+##### Note: Exceptions with respect to the number of characters in each respective field will be automatically handled by limiting the number of characters that can be entered.
 
 #### Use Case 5
 * Use Case Name: View list of records for a condition
@@ -197,3 +197,162 @@
 * Exceptions:
     * 1.1: A condition has no existing records.
     * 1.2: The systems displays a message saying “This condition has no existing records”
+
+##### Use Case 6.1 
+* Use Case Name: Edit record as a patient
+* Participating Actors: Patient
+* Goal: Edit the details of a selected record.
+* Trigger: A record is selected.
+* Precondition: There is an existing record that can be modified.
+* Postcondition: The selected record is modified.
+
+
+* Basic Flow:
+    * The system displays the entirety of the record. All of the fields are selectable except any ‘comments’ made by care provider(s).
+    * The patient selects and edits one or more fields.
+    * The user submits the changes (taps the “Submit” button.)
+    * The system updates selected record.
+    * The system displays the list of records.
+
+* Exceptions:
+    * 4.1: The system is offline
+    * 4.2: The changes are stored locally.
+    * 4.3: Updating the system will occur when connectivity resumes.
+    * Note: Any restrictions on character length will be accounted for automatically by the system.
+
+##### Use Case 6.2
+* Use Case Name: Edit record as a care provider
+* Participating Actors: Care provider
+* Goal: Edit a comment section of a selected record.
+* Trigger: A record is selected.
+* Precondition: There is an existing record that can be modified.
+* Postcondition: The selected record is modified.
+
+* Basic Flow:
+* The system displays the entirety of the record. The only field that  is modifiable is the ‘comments’ section.
+* The care provider selects the comment section.
+* The care provider adds a comment to the comment section.
+* The care provider presses “Submit”
+* The systems stores the new comment and displays the record.
+
+* Exceptions:
+* 4.1: The system is offline
+* 4.2: The changes are stored locally.
+* 4.3: Updating the system will occur when connectivity resumes.
+
+##### Note: Any restrictions on character length will be accounted for automatically by the system.
+
+#### Use Case 7
+* Use Case Name: Make a user profile
+* Participating Actors: Patient, Care provider
+* Goal: Create a user profile
+* Trigger: The “Create Account” button is pressed.
+* Precondition: The user does not have an existing account.
+* Postcondition: A user account is generated.
+
+* Basic Flow:
+    * The system displays the create account page.
+    * The user fills in all fields.
+    * The user presses “Submit”.
+    * The system stores the user profile.
+    * The system displays the appropriate screen depending on the selected user type. 
+
+* Exceptions:
+    * 3.1: Not all the fields are filled in or character-length criteria not met when the user presses “Submit”.
+    * 3.2: The system displays an error message prompting the user to fill in all the fields.
+    * 3.3: Return to 1.
+
+#### Use Case 8
+* Use Case Name: View list of patients
+* Participating Actors: Care provider
+* Goal: See all of the patients that are assigned to a care provider.
+* Trigger: The care provider is logged in
+* Precondition: The care provider has an existing account.
+* Postcondition: The system displays  the list of patients.
+
+* Basic Flow:
+    * The system retrieves and displays the list of patients assigned to the care provider.
+
+* Exceptions:
+    * There are no significant exceptions for this use case.
+
+#### Use Case 9
+* Use Case Name: Add a patient 
+* Participating Actors: Care provider
+* Goal: Add a new patient to the list of assigned patients.
+* Trigger: The “Add a new patient” button is pressed.
+* Precondition: The care provider is logged in and has an account.
+* Postcondition: A patient is added to the list of assigned patients.
+
+* Basic Flow:
+    * The system displays the “Add a new patient page”. 
+    * The user enters the patient ID into the textbox.
+    * The user hits “Submit”
+    * The system stores the patient ID into the list of assigned patients.
+    * The system displays the list of assigned patients.
+
+* Exceptions:
+    * 3.1.1: The patient ID is already in the list of assigned patients.
+    * 3.1.2: The system displays a message saying “A record of the patient already exists”. 
+    * 3.1.3: Return to 1.
+    * 3.2.1: The patient ID does not correspond to a valid patient.
+    * 3.2.2: The system displays a message saying “This patient does not exist”.
+    * 3.2.3: Return to 1.
+
+#### Use Case 10
+* Use Case Name: View patient’s conditions as a care provider
+* Participating Actors: Care provider
+* Goal: View a list of a patient’s conditions
+* Trigger: A patient is selected.
+* Precondition: The care provider is logged in and has an account.
+* Postcondition: The list of conditions for a patient is displayed.
+
+* Basic Flow:
+    * The system retrieves and displays the list of conditions for the selected patient.
+
+* Exceptions:
+    * 1.1: A patient has no existing conditions.
+    * 1.2: The systems displays a message saying “This selected patient has no current conditions”.
+
+#### Use Case 11
+* Use Case Name: Append comment to an existing condition of a patient as a care provider
+* Participating Actors: Care provider
+* Goal: Edit the comment section of a selected condition for a selected patient.
+* Trigger: A condition for a patient is selected.
+* Precondition: There is an existing condition for the patient.
+* Postcondition: The comment is appended to the condition.
+
+* Basic Flow:
+    * The systems displays a page which includes the list of records along with a button to add a comment.
+    * The care provider presses the “Add a Comment” button.
+    * The system displays a editable textbox for the comment.
+    * The care provider inserts the comment.
+    * The care provider hits the “Submit” button.
+    * The system logs the comment for that condition.
+    * The system displays the list of conditions for the patient.
+
+* Exceptions:
+    * There are no major exceptions for this use case.
+
+##### Note: Any restrictions on character length will be accounted for automatically by the system.
+
+#### Use Case 12
+* Use Case Name: Search for conditions, records or  patients 
+* Participating Actors: Patient, Care provider
+* Goal: Return a list of conditions
+* Trigger: The user  presses the “Search conditions/records” button.
+* Precondition: There must be patients with conditions stored in the system.
+* Postcondition: The list of conditions which match the search parameter is displayed.
+
+* Basic Flow:
+    * The user enters the search parameters.
+    * The user presses “Search conditions/records ”.
+    * The system queries the existing database and populates a list therefrom.
+    * The system displays the above mentioned list.
+    * The user can select an item an item from the list (via long click)
+    * The system displays the relevant information pertaining thereto. 
+
+* Exceptions:
+    * 3.1 No search results are returned by the system.
+    * 3.2 The system displays an error message stating: “No matching results”
+    * 3.3 Return to 1.
