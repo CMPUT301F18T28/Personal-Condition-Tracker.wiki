@@ -425,3 +425,6 @@ Note: Exceptions with respect to the number of characters in each respective fie
 
 * Exceptions:
     * There are no major exceptions for this use case.
+
+
+Wow Factor: We will use a map view to deal with records, and we will encrypt photos that are uploaded.
