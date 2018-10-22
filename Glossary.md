@@ -1,4 +1,4 @@
-# Here is a list of terms used in our use cases:
+**Here is a list of terms used in our use cases:**
 
 User: The user can be either a patient or a care provider who is logged onto the app so that they can keep track of their problems or their patient's problems. 
 
@@ -24,7 +24,7 @@ Geo-location: This is the geographic location of the condition / record.
 
 Body-location: This is the location on the body of the condition / record.
 
-# This project is licensed under the BSD 3-Clause Clear License. The details for this license can be found below:
+**This project is licensed under the BSD 3-Clause Clear License. The details for this license can be found below:**
 
 Copyright (c) 2018, the Personal Condition Tracker project authors.
 All rights reserved.
