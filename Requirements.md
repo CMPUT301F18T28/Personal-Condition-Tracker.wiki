@@ -356,3 +356,72 @@
     * 3.1 No search results are returned by the system.
     * 3.2 The system displays an error message stating: “No matching results”
     * 3.3 Return to 1.
+
+#### Use Case 13
+* Use Case Name: Delete Condition
+* Participating Actors: Patient
+* Goal: Delete a selected condition.
+* Trigger: A condition is selected.
+* Precondition: There is an existing condition that can be deleted.
+* Postcondition: The selected condition is removed from the patient’s list of conditions.
+
+* Basic Flow:
+    * The system prompts the patient to confirm that the selected condition should be deleted.
+    * The patient presses “Yes”
+    * The system removes the condition from the patient’s list of conditions.
+    * The system displays the patient’s newly modified list of conditions.
+
+* Exceptions:
+    * 4.1: The system is offline
+    * 4.2: The changes are stored locally.
+    * 4.3: Updating the system will occur when connectivity resumes.
+
+#### Use Case 14
+* Use Case Name: View user profile
+* Participating Actors: Patient, Care provider
+* Goal: See a user’s profile and associated contact information.
+* Trigger: A) The “User ID” button is pressed (for patients)
+           B) The “Patient ID” button is pressed for a selected patient on the screen displaying their list of conditions (for care providers)
+* Precondition: The user has a preexisting account and is logged in.
+* Postcondition: The selected user’s profile is displayed.
+
+* Basic Flow:
+    * The system displays the selected user’s profile, which includes their profile type, user ID, email address, phone number, and sex.
+
+* Exceptions:
+    * There are no major exceptions for this use case.
+Note: Exceptions with respect to the number of characters in each respective field will be automatically handled by limiting the number of characters that can be entered.
+
+#### Use Case 15
+* Use Case Name: Edit contact information
+* Participating Actors: Patient
+* Goal: Change the patient’s contact information
+* Trigger: The “Edit Contact Information” button is pressed.
+* Precondition: The patient has a preexisting account and is logged in.
+* Postcondition: The patient’s contact information is changed
+
+* Basic Flow:
+    * The system displays the patient’s current contact information.
+    * The user selects the field they wish to change and inputs the new information.
+    * The user presses “Submit”.
+    * The system updates the patient’s contact information with the new data.
+    * The system displays the patient’s user profile.
+
+* Exceptions:
+    * 3.1: Not all the fields are filled in or character-length criteria not met when the user presses “Submit”.
+    * 3.2: The system displays an error message prompting the user to fill in all the fields.
+    * 3.3: Return to 1.
+
+#### Use Case 16
+* Use Case Name: View records by location
+* Participating Actors: Patient, Care provider
+* Goal: See each record for a patient on a  map
+* Trigger: The “View map of records” button is pressed.
+* Precondition: The user is currently viewing the list of conditions for a patient and there are records which have locations.
+* Postcondition: The user sees all the records with locations displayed on a map
+
+* Basic Flow:
+    * The system displays a map with each record with a location displayed as a pin over its appropriate location.
+
+* Exceptions:
+    * There are no major exceptions for this use case.
