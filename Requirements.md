@@ -21,7 +21,7 @@
     * 4.2. The system displays an error message
     * 4.3. Loop back to step 2.
 
-#### Use Case 2
+#### Use Case 2:
 * Use Case Name: Add a record
 * Participating Actors: Patient
 * Goal: Add a record for a condition.
@@ -40,8 +40,7 @@
 * Exceptions:
     * Covered under the specific use cases that follow.
 
-
-##### Use Case 2.1
+##### Use Case 2.1:
 * Use Case Name: Add a geo-location to a record
 * Participating Actors: Patient
 * Goal: Add a geo-location to a record.
@@ -61,7 +60,7 @@
     * 1.3: The patient specifies a location by dropping a pin on the map of the current city.
     * 1.4: Return to 4.
 
-##### Use Case 2.2
+##### Use Case 2.2:
 * Use Case Name: Add a body-location to a record
 * Participating Actors: Patient
 * Goal: Add a body-location to a record.
@@ -78,7 +77,7 @@
 * Exceptions:
     * There should not be any notable exceptions for this use case.
 
-##### Use Case 2.3
+##### Use Case 2.3:
 * Use Case Name: Add a photo to a record
 * Participating Actors: Patient
 * Goal: Add a photo to a record.
@@ -101,7 +100,7 @@
     * 1.2: The system displays an error message telling the user that no more more photos can be appended (Potentially the option of deleting a photo is provided.)
     * 1.3: The returns to the record.
 
-###### Use Case 2.3.1
+###### Use Case 2.3.1:
 * Use Case Name: Take a photo
 * Participating Actors: Patient
 * Goal: Take a photo with the phone’s camera.
@@ -127,7 +126,7 @@
     * 8.1: The user presses “Take another photo”
     * 8.2: Return to 1.
 
-###### Use Case 2.3.2 
+###### Use Case 2.3.2:
 * Use Case Name: Upload a photo
 * Participating Actors: Patient
 * Goal: Add a photo to a record.
@@ -144,3 +143,57 @@
 
 * Exceptions:
     * Particular exceptions are addressed in the following use cases.
+
+#### Use Case 3
+* Use Case Name: View list of conditions
+* Participating Actors: Patient, Care provider
+* Goal: See all of the conditions for a given patient.
+* Trigger: A) A patient is selected by a care provider
+           B) The patient logs in.
+* Precondition: The patient has a list of conditions that been stored and the user is logged on and has a profile.
+* Postcondition: The system displays  the list of conditions.
+
+* Basic Flow:
+    * The system retrieves and displays the list of conditions for the patient.
+
+* Exceptions:
+    * 1.1: A patient has no existing conditions.
+    * 1.2: The systems displays a message saying “The patient has no existing conditions”
+
+#### Use Case 4
+* Use Case Name: Edit Condition
+* Participating Actors: Patient
+* Goal: Edit the details of a selected condition.
+* Trigger: A condition is selected.
+* Precondition: There is an existing condition that can be modified.
+* Postcondition: The selected condition is modified.
+
+* Basic Flow:
+    * The system displays the title, date, and description for the selected condition. All of the fields are selectable by long click and are thus editable.
+    * The user selects and edits one or more fields. 
+    * The user submits the changes (taps the “Submit” button.)
+    * The system updates selected condition.
+    * The system displays the list of conditions.
+
+* Exceptions:
+    * 4.1: The system is offline
+    * 4.2: The changes are stored locally.
+    * 4.3: Updating the system will occur when connectivity resumes.
+
+#### Note: Exceptions with respect to the number of characters in each respective field will be automatically handled by limiting the number of characters that can be entered.
+
+#### Use Case 5
+* Use Case Name: View list of records for a condition
+* Participating Actors: Patient, Care provider
+* Goal: See all of the records for a condition for a given patient.
+* Trigger: A) A patient and one of their conditions are selected by a care provider
+           B) The patient selects one of their conditions.
+* Precondition: The patient has a list of conditions and a list of records for those conditions that have been stored and the user is logged on and has a profile.
+* Postcondition: The system displays  the list of records.
+
+* Basic Flow:
+    * The system retrieves and displays the list of records for the condition.
+
+* Exceptions:
+    * 1.1: A condition has no existing records.
+    * 1.2: The systems displays a message saying “This condition has no existing records”
