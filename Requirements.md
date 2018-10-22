@@ -9,12 +9,12 @@
 * Postcondition: A condition has been created and stored in the app.
 
 * Basic Flow:
-    * System generates a new condition with the current date.
-    * System prompts the patient for a title and description.
-    * The patient enters the title and the description into the appropriate fields.
-    * The patient hits “Submit”.
-    * The system records the inputted title and description.
-    * The system displays the list of problems.
+    1. System generates a new condition with the current date.
+    2. System prompts the patient for a title and description.
+    3. The patient enters the title and the description into the appropriate fields.
+    4. The patient hits “Submit”.
+    5. The system records the inputted title and description.
+    6. The system displays the list of problems.
 
 * Exceptions:
     * 4.1. The user enters a title greater than 30 characters or 0 characters, or a description with greater than 300 characters or 0 characters.
