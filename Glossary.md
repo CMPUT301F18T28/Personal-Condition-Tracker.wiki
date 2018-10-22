@@ -23,13 +23,7 @@ Patient ID: This is a unique number given to each person using the app so that t
 
 Geo-location: This is the location 
 
-
-
-
-
-This project is licensed under the BSD 3-Clause Clear License. The details for this license can be found below:
-
-
+# This project is licensed under the BSD 3-Clause Clear License. The details for this license can be found below:
 
 Copyright (c) 2018, the Personal Condition Tracker project authors.
 All rights reserved.
