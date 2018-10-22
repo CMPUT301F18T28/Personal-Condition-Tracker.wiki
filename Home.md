@@ -1,6 +1,13 @@
-**Welcome to the Personal Condition Tracker wiki!** Personal Condition Tracker is a simple and attractive Android application that allows an individual to take, photos of skin issues and notes about medical issues. This wiki attempts to document and explain the various features implemented within it. Available pages are:
+**Welcome to the Personal Condition Tracker wiki!** 
+Personal Condition Tracker is a simple and attractive Android application that allows an individual to document, track and review the progression of a personal health issue (a 'condition'), thus serving to facilite enhanced clarity of communicating between patient and care provider, early detection and accurate prognosis with the aim of obtaining medical treatment as soon as possible.
 
-* Requirements: Detailed textual use cases describing the tasks for using the application
-* User Interface Mockup and Storyboard: Diagram of the layout of the main user interface and major dialogs, with comments describing the important elements. Also provided, storyboard sequences of using the application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input.
-* Release Planning: Planning of the major use cases and user stories that need to be done for Project Part 4, and what will be deferred until later for Project Part 5. This plan will likely evolve and should be maintained up-to-date in this wiki.
-* Glossary and Information Sources: Defines any special terminology used. Provides a list of useful informational references and links to related or competitive products.
+This wiki delineates the requirements provided to us by our client (Abram Hindle), documents the progression of the project and helps to explains its various features. Currently, available pages are as follows:
+
+* Requirements: A comprehensive list of detailed textual use cases serving to illustrate the planned functionality of the application.
+
+* User Interface Mockup and Storyboard: A diagram of the layout for the main user interface and major dialogs, with comments on the most important elements. The storyboard provides a visual simulation of the various possible 
+sequences encountered when using the application, illustrating transitions between various states based on user input.
+
+* Release Planning: A tentative schedule separating each of the various use cases into one of two respective stages of development, namely, Project Part 4 or Part 5. 
+
+* Glossary and Information Sources: Defines any special application-specific terminology and provides a list of useful references and/or links to related products or services.
