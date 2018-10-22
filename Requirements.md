@@ -17,6 +17,6 @@
  * The system displays the list of problems.
 
 Exceptions:
-4.1. The user enters a title greater than 30 characters or 0 characters, or a description with greater than 300 characters or 0 characters.
-4.2. The system displays an error message
-4.3. Loop back to step 2.
+* 4.1. The user enters a title greater than 30 characters or 0 characters, or a description with greater than 300 characters or 0 characters.
+* 4.2. The system displays an error message
+* 4.3. Loop back to step 2.
