@@ -16,7 +16,8 @@
     * Category: Patient List
     * Can use this to test patient ID functionality.
     * TODO by 2018-11-02
-5. Create test upload and download buttons
+5. Create test upload and download buttons in the app
+    * These will be useful to test if the database is working
 6. Get basic server connectivity working:
     * This will be the highest risk of completion and should be started on early!
     1. Get it so that the app can upload example data
