@@ -427,4 +427,4 @@ Note: Exceptions with respect to the number of characters in each respective fie
     * There are no major exceptions for this use case.
 
 
-Wow Factor: We will use a map view to deal with records, and we will encrypt photos that are uploaded.
+Wow Factor: When viewing the records, we will use a Google Maps map view to display all the records that have geo-locations. We will encrypt photos that are uploaded and decrypt the photos when viewed by the user using the java AES library.
