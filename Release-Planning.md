@@ -92,6 +92,7 @@
     * Category: Profile
     * Would be helpful to see the profile for upload and download testing in the future
     * TODO by ASAO
+13. Implement full server connectivity and persistence.
 
 ### Notes
 * Use Cases of a same category should be completed by the same developer. Adding must be done before editing, and editing should be started before viewing as it is higher risk.
