@@ -1,4 +1,4 @@
-### To be done for Project Part 4 (v0.4)
+### Completed by Project Part 4 (v0.4)
 1. Ask Project Manager what the server will be like
     * Will the server be hosted?
     * Will we be writing the server?
@@ -64,7 +64,7 @@
     * Relies on: Use Cases 2 & 3
     * TODO by TBD
 
-### To be left for Project Part 5 (v0.5)
+### To be  for Project Part 5 (v0.5)
 1. Fulfill Use Case 2.3 - Add a photo to a record
     * Category: Record
 2. Fulfill Use Case 2.3.1 - Take a photo
@@ -73,26 +73,32 @@
 3. Fulfill Use Case 2.3.2 - Upload a photo
     * This relies on server connectivity working, therefore will be done in v0.5
     * TODO by TBD
-4. Fulfill Use Case 8 - View list of patients
-    * Category: Patient List
-    * Relies on: Use Case 9 
-5. Fulfill Use Case 10 - View patient’s conditions as a care provider
-    * Category: Condition
-    * Relies on: Use Case 3
-    * TODO by TBD
-6. Fulfill Use Case 11 - Append comment to an existing condition of a patient as a care provider
+4. Fulfill Use Case 11 - Append comment to an existing condition of a patient as a care provider
     *  Category: Condition
     * TODO by TBD
-7. Fulfill Use Case 12 - Append comment to an existing condition of a patient as a care provider
+5. Fulfill Use Case 12 - Append comment to an existing condition of a patient as a care provider
     *  Category: Condition
     * TODO by TBD
-8. Fulfill Use Case 16 - View records by location
+6. Fulfill Use Case 16 - View records by location
     *  Category: Record
     * TODO by TBD
-9. Fulfill Wow Factor One - dealing with records (that have locations) from a map view.
+7. Fulfill Wow Factor One - dealing with records (that have locations) from a map view.
     * TODO by TBD
-10. Fulfill Wow Factor Two - encrypt photos that are uploaded.
+8. Fulfill Wow Factor Two - encrypt photos that are uploaded.
     * TODO by TBD
+9. Fulfill Use Case 2.1 - Add a geo-location to a record
+    * Category: Record
+    * TODO by TBD
+10. Fulfill Use Case 2.2 - Add a body-location to a record
+    * Category: Record
+    * TODO by TBD
+11. Fulfill Use Case 15 - Edit contact information
+    * Category: Profile
+    * Would be helpful to edit the profile for upload and download testing in the future
+    * TODO by 2018-11-05
+12. Fulfill Use Case 14 - View user profile
+    * Category: Profile
+    * Would be helpful to see the profile for upload and download testing in the future
 
 ### Notes
 * Use Cases of a same category should be completed by the same developer. Adding must be done before editing, and editing should be started before viewing as it is higher risk.
