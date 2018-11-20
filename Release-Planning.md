@@ -47,6 +47,14 @@
     * Category: Record & Condition
     * Relies on: Use Cases 2 & 3
     * TODO by TBD
+14. Fulfill Use Case 8-  View list of patients
+    * Category: Patient List
+    * Relies on: Use Case 9
+    * TODO by TBD
+15. Fulfill Use Case 10 - View patient’s conditions as a care provider
+    * Category: Condition
+    * Relies on: Use Cases 3
+    * TODO by TBD
 
 ### To be  for Project Part 5 (v0.5)
 1. Fulfill Use Case 2.3 - Add a photo to a record
@@ -79,10 +87,11 @@
 11. Fulfill Use Case 15 - Edit contact information
     * Category: Profile
     * Would be helpful to edit the profile for upload and download testing in the future
-    * TODO by 2018-11-05
+    * TODO by ASAP
 12. Fulfill Use Case 14 - View user profile
     * Category: Profile
     * Would be helpful to see the profile for upload and download testing in the future
+    * TODO by ASAO
 
 ### Notes
 * Use Cases of a same category should be completed by the same developer. Adding must be done before editing, and editing should be started before viewing as it is higher risk.
