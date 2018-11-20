@@ -16,50 +16,34 @@
     * Category: Patient List
     * Can use this to test patient ID functionality.
     * TODO by 2018-11-02
-5. Create test upload and download buttons in the app
-    * These will be useful to test if the database is working
-6. Get basic server connectivity working:
+5. Get basic server connectivity working:
     * This will be the highest risk of completion and should be started on early!
     1. Get it so that the app can upload example data
     2. Get it so that the app can download example data
     * TODO by 2018-11-16
-7. Test the server connectivity from the app
-8. Fulfill Use Case 14 - View user profile
-    * Category: Profile
-    * Would be helpful to see the profile for upload and download testing in the future
-    * TODO by 2018-11-05
-9. Fulfill Use Case 15 - Edit contact information
-    * Category: Profile
-    * Would be helpful to edit the profile for upload and download testing in the future
-    * TODO by 2018-11-05
-10. Fulfill Use Case 1 - Add a condition
+6. Test the server connectivity from the app
+7. Fulfill Use Case 1 - Add a condition
     * Category: Condition
     * TODO by TBD
-11. Fulfill Use Case 13 - Delete Condition
+8. Fulfill Use Case 13 - Delete Condition
     * Category: Condition
     * TODO by TBD
-12. Fulfill Use Case 4 - Edit Condition
+9. Fulfill Use Case 4 - Edit Condition
     * Category: Condition
     * Relies on: Use Case 1
     * TODO by TBD
-13. Fulfill Use Case 3 - View list of conditions
+10. Fulfill Use Case 3 - View list of conditions
     * Category: Condition
     * Relies on: Use Case 4
     * TODO by TBD
-14. Fulfill Use Case 2 - Add a record
+11. Fulfill Use Case 2 - Add a record
     * Category: Record
     * TODO by TBD
-15. Fulfill Use Case 2.1 - Add a geo-location to a record
-    * Category: Record
-    * TODO by TBD
-16. Fulfill Use Case 2.2 - Add a body-location to a record
-    * Category: Record
-    * TODO by TBD
-17. Fulfill Use Cases 6.1 & 6.2 - Edit record 
+12. Fulfill Use Cases 6.1 & 6.2 - Edit record 
     * Category: Record
     * Relies on: Use Case 2
     * TODO by TBD
-18. Fulfill Use Case 5 -  View list of records for a condition
+13. Fulfill Use Case 5 -  View list of records for a condition
     * Category: Record & Condition
     * Relies on: Use Cases 2 & 3
     * TODO by TBD
