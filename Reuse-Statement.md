@@ -1,1 +1,15 @@
 ## Reuse Statement
+
+This code base for this project was developed with the help of the following sources:
+* Abram Hindle, Student Picker for Android: 3 Developing and Testing the Model, 
+      https://www.youtube.com/watch?v=k9ZNbsc0Qgo , 2014-09-11, retrieved 2018-10-01
+* Abram Hindle, Student Picker for Android: 4 Navigation between Activities, 
+      https://www.youtube.com/watch?v=fxjIA4HIruU , 2014-09-11, retrieved 2018-10-01
+* Abram Hindle, Student Picker for Android: 5 Controllers and adding students, 
+      https://www.youtube.com/watch?v=uLnoI7mbuEo , 2014-09-11, retrieved 2018-10-01
+* Abram Hindle, Student Picker for Android: 6 ListView, ArrayAdapter and Observer Pattern,
+      https://www.youtube.com/watch?v=7zKCuqScaRE, 2014-09-13, retrieved 2018-10-01
+* Joshua Charles Campbell (joshua2ua), LonelyTwitter, https://github.com/joshua2ua/lonelyTwitter, 
+      2015-09-14, retrieved 2018-10-01
+* Abram Hindle, FillerCreepForAndroid, https://github.com/abramhindle/FillerCreepForAndroid
+      2018-09-27, retrieved 2018-10-01
