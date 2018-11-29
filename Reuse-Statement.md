@@ -13,3 +13,4 @@ This code base for this project was developed with the help of the following sou
       2015-09-14, retrieved 2018-10-01
 * Abram Hindle, FillerCreepForAndroid, https://github.com/abramhindle/FillerCreepForAndroid
       2018-09-27, retrieved 2018-10-01
+* https://stackoverflow.com/questions/5309190/android-pick-images-from-gallery , retrieved 2018-11-29
