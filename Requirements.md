@@ -429,4 +429,4 @@ Note: Exceptions with respect to the number of characters in each respective fie
 
 Wow Factor 1: When viewing the records, we will use a Google Maps map view to display all the records that have geo-locations. 
 
-Wow Factor 2: We will encrypt photos that are uploaded and decrypt the photos when viewed by the user using the java AES library.
+Wow Factor 2: We will have a nice UI for selecting body locations. 
