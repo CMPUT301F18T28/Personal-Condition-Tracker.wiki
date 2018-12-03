@@ -1,6 +1,6 @@
 ### Below are detailed textual use cases describing the tasks for using the application:
 
-#### Use Case 1:
+#### Use Case 1: Complete
 * Use Case Name: Add a condition
 * Participating Actors: Patient
 * Goal: Add a condition with a title, date, and description.
@@ -21,7 +21,7 @@
     * 4.2. The system displays an error message
     * 4.3. Loop back to step 2.
 
-#### Use Case 2:
+#### Use Case 2: Complete
 * Use Case Name: Add a record
 * Participating Actors: Patient
 * Goal: Add a record for a condition.
@@ -40,7 +40,7 @@
 * Exceptions:
     * Covered under the specific use cases that follow.
 
-##### Use Case 2.1:
+##### Use Case 2.1: Complete
 * Use Case Name: Add a geo-location to a record
 * Participating Actors: Patient
 * Goal: Add a geo-location to a record.
@@ -60,7 +60,7 @@
     * 1.3: The patient specifies a location by dropping a pin on the map of the current city.
     * 1.4: Return to 4.
 
-##### Use Case 2.2:
+##### Use Case 2.2: Complete
 * Use Case Name: Add a body-location to a record
 * Participating Actors: Patient
 * Goal: Add a body-location to a record.
@@ -77,7 +77,7 @@
 * Exceptions:
     * There should not be any notable exceptions for this use case.
 
-##### Use Case 2.3:
+##### Use Case 2.3: Complete
 * Use Case Name: Add a photo to a record
 * Participating Actors: Patient
 * Goal: Add a photo to a record.
@@ -100,7 +100,7 @@
     * 1.2: The system displays an error message telling the user that no more more photos can be appended (Potentially the option of deleting a photo is provided.)
     * 1.3: The returns to the record.
 
-###### Use Case 2.3.1:
+###### Use Case 2.3.1: Complete
 * Use Case Name: Take a photo
 * Participating Actors: Patient
 * Goal: Take a photo with the phone’s camera.
@@ -126,7 +126,7 @@
     * 8.1: The user presses “Take another photo”
     * 8.2: Return to 1.
 
-###### Use Case 2.3.2:
+###### Use Case 2.3.2: 
 * Use Case Name: Upload a photo
 * Participating Actors: Patient
 * Goal: Add a photo to a record.
@@ -144,7 +144,7 @@
 * Exceptions:
     * Particular exceptions are addressed in the following use cases.
 
-#### Use Case 3
+#### Use Case 3: Complete
 * Use Case Name: View list of conditions
 * Participating Actors: Patient, Care provider
 * Goal: See all of the conditions for a given patient.
@@ -160,7 +160,7 @@
     * 1.1: A patient has no existing conditions.
     * 1.2: The systems displays a message saying “The patient has no existing conditions”
 
-#### Use Case 4
+#### Use Case 4: Complete
 * Use Case Name: Edit Condition
 * Participating Actors: Patient
 * Goal: Edit the details of a selected condition.
@@ -182,7 +182,7 @@
 
 ##### Note: Exceptions with respect to the number of characters in each respective field will be automatically handled by limiting the number of characters that can be entered.
 
-#### Use Case 5
+#### Use Case 5: Complete
 * Use Case Name: View list of records for a condition
 * Participating Actors: Patient, Care provider
 * Goal: See all of the records for a condition for a given patient.
@@ -198,7 +198,7 @@
     * 1.1: A condition has no existing records.
     * 1.2: The systems displays a message saying “This condition has no existing records”
 
-##### Use Case 6.1 
+##### Use Case 6.1: Complete 
 * Use Case Name: Edit record as a patient
 * Participating Actors: Patient
 * Goal: Edit the details of a selected record.
@@ -220,7 +220,7 @@
     * 4.3: Updating the system will occur when connectivity resumes.
     * Note: Any restrictions on character length will be accounted for automatically by the system.
 
-##### Use Case 6.2
+##### Use Case 6.2: Complete
 * Use Case Name: Edit record as a care provider
 * Participating Actors: Care provider
 * Goal: Edit a comment section of a selected record.
@@ -242,7 +242,7 @@
 
 ##### Note: Any restrictions on character length will be accounted for automatically by the system.
 
-#### Use Case 7
+#### Use Case 7: Complete
 * Use Case Name: Make a user profile
 * Participating Actors: Patient, Care provider
 * Goal: Create a user profile
@@ -262,7 +262,7 @@
     * 3.2: The system displays an error message prompting the user to fill in all the fields.
     * 3.3: Return to 1.
 
-#### Use Case 8
+#### Use Case 8: Complete
 * Use Case Name: View list of patients
 * Participating Actors: Care provider
 * Goal: See all of the patients that are assigned to a care provider.
@@ -276,7 +276,7 @@
 * Exceptions:
     * There are no significant exceptions for this use case.
 
-#### Use Case 9
+#### Use Case 9: Complete
 * Use Case Name: Add a patient 
 * Participating Actors: Care provider
 * Goal: Add a new patient to the list of assigned patients.
@@ -299,7 +299,7 @@
     * 3.2.2: The system displays a message saying “This patient does not exist”.
     * 3.2.3: Return to 1.
 
-#### Use Case 10
+#### Use Case 10: Complete
 * Use Case Name: View patient’s conditions as a care provider
 * Participating Actors: Care provider
 * Goal: View a list of a patient’s conditions
@@ -314,7 +314,7 @@
     * 1.1: A patient has no existing conditions.
     * 1.2: The systems displays a message saying “This selected patient has no current conditions”.
 
-#### Use Case 11
+#### Use Case 11: Complete
 * Use Case Name: Append comment to an existing condition of a patient as a care provider
 * Participating Actors: Care provider
 * Goal: Edit the comment section of a selected condition for a selected patient.
@@ -336,7 +336,7 @@
 
 ##### Note: Any restrictions on character length will be accounted for automatically by the system.
 
-#### Use Case 12
+#### Use Case 12: Complete
 * Use Case Name: Search for conditions, records or  patients 
 * Participating Actors: Patient, Care provider
 * Goal: Return a list of conditions
@@ -357,7 +357,7 @@
     * 3.2 The system displays an error message stating: “No matching results”
     * 3.3 Return to 1.
 
-#### Use Case 13
+#### Use Case 13: Complete
 * Use Case Name: Delete Condition
 * Participating Actors: Patient
 * Goal: Delete a selected condition.
@@ -376,7 +376,7 @@
     * 4.2: The changes are stored locally.
     * 4.3: Updating the system will occur when connectivity resumes.
 
-#### Use Case 14
+#### Use Case 14: Complete
 * Use Case Name: View user profile
 * Participating Actors: Patient, Care provider
 * Goal: See a user’s profile and associated contact information.
@@ -392,7 +392,7 @@
     * There are no major exceptions for this use case.
 Note: Exceptions with respect to the number of characters in each respective field will be automatically handled by limiting the number of characters that can be entered.
 
-#### Use Case 15
+#### Use Case 15: Complete
 * Use Case Name: Edit contact information
 * Participating Actors: Patient
 * Goal: Change the patient’s contact information
@@ -412,7 +412,7 @@ Note: Exceptions with respect to the number of characters in each respective fie
     * 3.2: The system displays an error message prompting the user to fill in all the fields.
     * 3.3: Return to 1.
 
-#### Use Case 16
+#### Use Case 16: Complete
 * Use Case Name: View records by location
 * Participating Actors: Patient, Care provider
 * Goal: See each record for a patient on a  map
