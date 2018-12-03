@@ -17,3 +17,8 @@ This code base for this project was developed with the help of the following sou
 * Abram Hindle, BogoPicGen, https://github.com/abramhindle/BogoPicGen 2012-01-03, retrieved 2018-11-29
 * https://stackoverflow.com/questions/5309190/android-pick-images-from-gallery , retrieved 2018-11-29
 * http://codetheory.in/android-image-slideshow-using-viewpager-pageradapter/, retrieved 2018-12-02
+*Subsampling-scale-image-view library, retrieved 2018-11-28
+https://github.com/davemorrissey/subsampling-scale-image-view/blob/master/sample/src/main/java/com/davemorrissey/labs/subscaleview/test/AbstractPagesActivity.java
+*PinView class, retrieved 2018-11-29
+https://github.com/davemorrissey/subsampling-scale-image-view/blob/master/sample/src/main/java/com/davemorrissey/labs/subscaleview/test/extension/views/PinView.java
+
