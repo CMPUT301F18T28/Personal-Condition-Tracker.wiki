@@ -87,12 +87,13 @@
     * Category: Profile
     * Would be helpful to see the profile for upload and download testing in the future
 
-
-
-### Not Completed
-1. Fulfill Use Case 16 - View records by location
+13. Fulfill Use Case 16 - View records by location
     *  Category: Record
 
-2. Implement full server connectivity and persistence.
+### Not Completed
+
+1. Implement offline server behaviour.
+2. Searching on body locations / geo-locations.
+
 ### Notes
 * Use Cases of a same category should be completed by the same developer. Adding must be done before editing, and editing should be started before viewing as it is higher risk.
