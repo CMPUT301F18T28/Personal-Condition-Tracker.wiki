@@ -13,7 +13,7 @@ This code base for this project was developed with the help of the following sou
       2015-09-14, retrieved 2018-10-01
 * Abram Hindle, FillerCreepForAndroid, https://github.com/abramhindle/FillerCreepForAndroid
       2018-09-27, retrieved 2018-10-01
-* https://github.com/vingk/cameratest2 , retrieved 2018-11-29
+* Vinakumar Kulkarni, cameratest2, https://github.com/vingk/cameratest2 2018-11-24, retrieved 2018-11-29
 * Abram Hindle, BogoPicGen, https://github.com/abramhindle/BogoPicGen 2012-01-03, retrieved 2018-11-29
 * JMRboosties, android pick image from gallery, https://stackoverflow.com/questions/5309190/android-pick-images-from-gallery 2011-03-15, retrieved 2018-11-29
 * Rishabh, Android Image Slideshow using ViewPager with PagerAdapter, http://codetheory.in/android-image-slideshow-using-viewpager-pageradapter/ 2014-10-13, retrieved 2018-12-02
