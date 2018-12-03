@@ -16,3 +16,4 @@ This code base for this project was developed with the help of the following sou
 * https://github.com/vingk/cameratest2 , retrieved 2018-11-29
 * Abram Hindle, BogoPicGen, https://github.com/abramhindle/BogoPicGen 2012-01-03, retrieved 2018-11-29
 * https://stackoverflow.com/questions/5309190/android-pick-images-from-gallery , retrieved 2018-11-29
+* http://codetheory.in/android-image-slideshow-using-viewpager-pageradapter/, retrieved 2018-12-02
