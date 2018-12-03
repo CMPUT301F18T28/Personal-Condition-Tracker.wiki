@@ -15,10 +15,8 @@ This code base for this project was developed with the help of the following sou
       2018-09-27, retrieved 2018-10-01
 * https://github.com/vingk/cameratest2 , retrieved 2018-11-29
 * Abram Hindle, BogoPicGen, https://github.com/abramhindle/BogoPicGen 2012-01-03, retrieved 2018-11-29
-* https://stackoverflow.com/questions/5309190/android-pick-images-from-gallery , retrieved 2018-11-29
-* http://codetheory.in/android-image-slideshow-using-viewpager-pageradapter/, retrieved 2018-12-02
-*Subsampling-scale-image-view library, retrieved 2018-11-28
-https://github.com/davemorrissey/subsampling-scale-image-view/blob/master/sample/src/main/java/com/davemorrissey/labs/subscaleview/test/AbstractPagesActivity.java
-*PinView class, retrieved 2018-11-29
-https://github.com/davemorrissey/subsampling-scale-image-view/blob/master/sample/src/main/java/com/davemorrissey/labs/subscaleview/test/extension/views/PinView.java
-
+* JMRboosties, android pick image from gallery, https://stackoverflow.com/questions/5309190/android-pick-images-from-gallery 2011-03-15, retrieved 2018-11-29
+* Rishabh, Android Image Slideshow using ViewPager with PagerAdapter, http://codetheory.in/android-image-slideshow-using-viewpager-pageradapter/ 2014-10-13, retrieved 2018-12-02
+* Dave Morrissey, Subsampling-scale-image-view library, https://github.com/davemorrissey/subsampling-scale-image-view/blob/master/sample/src/main/java/com/davemorrissey/labs/subscaleview/test/AbstractPagesActivity.java 2017-11-22, retrieved 2018-11-28
+* Dave Morrissey, PinView class, https://github.com/davemorrissey/subsampling-scale-image-view/blob/master/sample/src/main/java/com/davemorrissey/labs/subscaleview/test/extension/views/PinView.java 2018-03-15, retrieved 2018-11-29
+* Jon Skeet, https://stackoverflow.com/questions/7360403/base-64-encode-and-decode-example-code 2011-09-09, retrieved 2018-12-02
