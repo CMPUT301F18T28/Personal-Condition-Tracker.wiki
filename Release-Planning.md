@@ -89,6 +89,7 @@
 
 13. Fulfill Use Case 16 - View records by location
     *  Category: Record
+14. Fulfill Wow Factor 2 - Have a nice UI for body location selection.
 
 ### Not Completed
 
