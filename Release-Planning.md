@@ -90,11 +90,9 @@
 
 
 ### Not Completed
-6. Fulfill Use Case 16 - View records by location
+1. Fulfill Use Case 16 - View records by location
     *  Category: Record
 
-8. Fulfill Wow Factor Two - encrypt photos that are uploaded.
-
-13. Implement full server connectivity and persistence.
+2. Implement full server connectivity and persistence.
 ### Notes
 * Use Cases of a same category should be completed by the same developer. Adding must be done before editing, and editing should be started before viewing as it is higher risk.
