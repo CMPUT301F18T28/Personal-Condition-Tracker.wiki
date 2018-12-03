@@ -22,3 +22,4 @@ This code base for this project was developed with the help of the following sou
 * Dave Morrissey, Subsampling-scale-image-view library, https://github.com/davemorrissey/subsampling-scale-image-view/blob/master/sample/src/main/java/com/davemorrissey/labs/subscaleview/test/AbstractPagesActivity.java 2017-11-22, retrieved 2018-11-28
 * Dave Morrissey, PinView class, https://github.com/davemorrissey/subsampling-scale-image-view/blob/master/sample/src/main/java/com/davemorrissey/labs/subscaleview/test/extension/views/PinView.java 2018-03-15, retrieved 2018-11-29
 * Stackoverflow, Jon Skeet, https://stackoverflow.com/questions/7360403/base-64-encode-and-decode-example-code 2011-09-09, retrieved 2018-12-02
+*Silhoute of man and woman attributable to www.freepik.com
